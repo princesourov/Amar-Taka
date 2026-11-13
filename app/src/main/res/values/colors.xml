@@ -40,6 +40,8 @@
     <color name="chart_9">#B08D57</color>
     <color name="chart_10">#6B7A8F</color>
 
+
+
     <!-- Not overridden in values-night — the launcher icon background stays constant. -->
     <color name="ic_launcher_background">#145C4B</color>
 </resources>

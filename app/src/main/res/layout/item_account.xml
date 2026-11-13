@@ -1,75 +1,112 @@
-<?xml version="1.0" encoding="utf-8"?>
-<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_marginBottom="@dimen/spacing_md">
+    android:layout_marginStart="16dp"
+    android:layout_marginEnd="16dp"
+    android:layout_marginBottom="14dp"
+    app:cardBackgroundColor="@color/color_surface"
+    app:cardCornerRadius="28dp"
+    app:cardElevation="4dp"
+    app:strokeWidth="0dp">
 
-    <LinearLayout
+    <FrameLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:gravity="center_vertical"
-        android:orientation="horizontal"
-        android:paddingStart="16dp"
-        android:paddingTop="16dp"
-        android:paddingEnd="6dp"
-        android:paddingBottom="16dp">
+        android:layout_height="wrap_content">
 
+        <!-- soft green wave at the bottom-left of the card -->
         <ImageView
-            android:layout_width="46dp"
-            android:layout_height="46dp"
-            android:background="@drawable/bg_icon_square"
+            android:layout_width="150dp"
+            android:layout_height="44dp"
+            android:layout_gravity="bottom|start"
             android:importantForAccessibility="no"
-            android:padding="11dp"
-            android:src="@drawable/ic_accounts"
-            app:tint="?attr/colorPrimary" />
+            android:scaleType="fitXY"
+            android:src="@drawable/bg_account_card_wave" />
 
         <LinearLayout
-            android:layout_width="0dp"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginStart="14dp"
-            android:layout_weight="1"
-            android:orientation="vertical">
+            android:gravity="center_vertical"
+            android:minHeight="104dp"
+            android:orientation="horizontal"
+            android:paddingStart="16dp"
+            android:paddingTop="16dp"
+            android:paddingEnd="8dp"
+            android:paddingBottom="16dp">
 
+            <!-- icon in soft green circle -->
+            <FrameLayout
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:background="@drawable/bg_icon_circle">
+
+                <ImageView
+                    android:id="@+id/accountIcon"
+                    android:layout_width="38dp"
+                    android:layout_height="38dp"
+                    android:layout_gravity="center"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/account"
+                    app:tint="@color/chart_1" />
+            </FrameLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/accountName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:maxLines="1"
+                    android:textColor="@color/color_primary"
+                    android:textSize="19sp"
+                    tools:text="Islami bank" />
+
+                <TextView
+                    android:id="@+id/accountType"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:fontFamily="@font/poppins_bold"
+                    android:textColor="@color/color_on_secondary"
+                    android:textSize="15sp"
+                    tools:text="Bank" />
+            </LinearLayout>
+
+            <!-- balance pill -->
             <TextView
-                android:id="@+id/accountName"
+                android:id="@+id/accountBalance"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:fontFamily="@font/poppins_semibold"
-                android:textAppearance="?attr/textAppearanceTitleMedium"
-                android:textSize="16sp"
-                tools:text="Bank" />
+                android:layout_marginStart="8dp"
+                android:background="@drawable/bg_balance_pill"
+                android:fontFamily="@font/poppins_bold"
+                android:paddingStart="16dp"
+                android:paddingTop="9dp"
+                android:paddingEnd="16dp"
+                android:paddingBottom="9dp"
+                android:textColor="@color/chart_1"
+                android:textSize="18sp"
+                tools:text="৳2,118.87" />
 
-            <TextView
-                android:id="@+id/accountType"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="2dp"
-                android:fontFamily="@font/poppins_semibold"
-                android:textAppearance="?attr/textAppearanceBodySmall"
-                tools:text="Bank" />
+            <ImageButton
+                android:id="@+id/accountMenuButton"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_marginStart="2dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/action_more_options"
+                app:srcCompat="@drawable/ic_more_vert"
+                app:tint="@color/color_primary" />
+
         </LinearLayout>
-
-        <TextView
-            android:id="@+id/accountBalance"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginStart="@dimen/spacing_sm"
-            android:fontFamily="@font/poppins_bold"
-            android:textAppearance="?attr/textAppearanceTitleLarge"
-            android:textSize="18sp"
-            tools:text="৳15,000.00" />
-
-        <ImageButton
-            android:id="@+id/accountMenuButton"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:layout_marginStart="2dp"
-            android:background="?attr/selectableItemBackgroundBorderless"
-            android:contentDescription="@string/action_more_options"
-            app:srcCompat="@drawable/ic_more_vert"
-            app:tint="?attr/colorOnSurfaceVariant" />
-
-    </LinearLayout>
+    </FrameLayout>
 </com.google.android.material.card.MaterialCardView>

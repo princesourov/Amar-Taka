@@ -88,7 +88,7 @@
 
                 <FrameLayout
                     android:layout_width="match_parent"
-                    android:layout_height="220dp"
+                    android:layout_height="227dp"
                     android:background="@drawable/bg_hero_gradient">
 
                     <ImageView
@@ -118,7 +118,7 @@
                                 android:background="@drawable/bg_icon_square_hero"
                                 android:importantForAccessibility="no"
                                 android:padding="11dp"
-                                android:src="@drawable/ic_accounts"
+                                android:src="@drawable/account"
                                 app:tint="@color/color_on_hero" />
 
                             <TextView
@@ -235,7 +235,7 @@
                                         android:background="@drawable/bg_icon_circle_hero"
                                         android:importantForAccessibility="no"
                                         android:padding="10dp"
-                                        android:src="@drawable/ic_people"
+                                        android:src="@drawable/ic_handshake"
                                         app:tint="@color/color_on_hero" />
 
                                     <LinearLayout
@@ -339,7 +339,7 @@
                                         android:background="@drawable/bg_icon_circle_hero"
                                         android:importantForAccessibility="no"
                                         android:padding="10dp"
-                                        android:src="@drawable/ic_accounts"
+                                        android:src="@drawable/account"
                                         app:tint="@color/color_on_hero" />
 
                                     <LinearLayout
@@ -813,7 +813,7 @@
                             android:background="@drawable/bg_icon_circle_surface"
                             android:padding="5dp"
                             android:src="@drawable/ic_arrow_down"
-                            app:tint="@color/color_on_hero" />
+                            app:tint="@color/color_surface_variant" />
 
                         <TextView
                             android:layout_width="match_parent"

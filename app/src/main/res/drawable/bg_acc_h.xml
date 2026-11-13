@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Base green gradient with rounded bottom corners -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="315"
+                android:endColor="#1FA14F"
+                android:startColor="#0B7A3B"
+                android:type="linear" />
+            <corners
+                android:bottomLeftRadius="48dp"
+                android:bottomRightRadius="36dp"
+                android:topLeftRadius="0dp"
+                android:topRightRadius="0dp" />
+        </shape>
+    </item>
+
+    <!-- Soft light-green circle on the top-right (like the screenshot) -->
+    <item
+        android:width="200dp"
+        android:height="200dp"
+        android:end="-60dp"
+        android:gravity="top|end"
+        android:top="-70dp">
+        <shape android:shape="oval">
+            <solid android:color="#26B6F26A" />
+        </shape>
+    </item>
+
+</layer-list>
