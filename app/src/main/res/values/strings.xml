@@ -211,6 +211,8 @@
     <string name="last_30_days">Last 30 Days</string>
     <string name="trash">Trash</string>
     <string name="recurring">Recurring</string>
+    <string name="manage_your_people">Manage your people</string>
+    <string name="view_and_manage">View and manage your transactions</string>
 
 
 </resources>

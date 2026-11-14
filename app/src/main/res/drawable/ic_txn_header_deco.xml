@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="110dp" android:height="90dp" android:viewportWidth="110" android:viewportHeight="90">
+    <!--  receipt  -->
+    <path android:fillAlpha="0.3" android:fillColor="@color/color_on_hero" android:pathData="M20,6h46a6,6 0,0 1,6 6v62a6,6 0,0 1,-6 6h-46a6,6 0,0 1,-6 -6v-62a6,6 0,0 1,6 -6z"/>
+    <path android:fillAlpha="0.45" android:fillColor="@color/chart_1" android:pathData="M24,20h30v4h-30zM24,32h38v4h-38zM24,44h26v4h-26z"/>
+    <!--  coin stack  -->
+    <path android:fillAlpha="0.4" android:fillColor="@color/color_on_hero" android:pathData="M64,40h38v34h-38z"/>
+    <path android:fillAlpha="0.4" android:fillColor="@color/color_on_hero" android:pathData="M83,40m-19,0a19,7 0,1 0,38 0a19,7 0,1 0,-38 0"/>
+    <path android:fillAlpha="0.4" android:fillColor="@color/chart_1" android:pathData="M83,74m-19,0a19,7 0,1 0,38 0a19,7 0,1 0,-38 0"/>
+    <path android:fillAlpha="0.55" android:fillColor="@color/chart_1" android:pathData="M83,38m-19,0a19,7 0,1 0,38 0a19,7 0,1 0,-38 0"/>
+</vector>

@@ -331,6 +331,9 @@ class ReportsFragment : Fragment() {
         binding.netValue.setTextColor(
             ContextCompat.getColor(requireContext(), if (s.netCashFlowMinor >= 0) R.color.color_positive else R.color.color_negative)
         )
+        binding.netCaption.setTextColor(
+            ContextCompat.getColor(requireContext(), if (s.netCashFlowMinor >= 0) R.color.color_positive else R.color.color_negative)
+        )
         binding.netCaption.text = getString(
             when {
                 s.netCashFlowMinor > 0 -> R.string.report_net_positive

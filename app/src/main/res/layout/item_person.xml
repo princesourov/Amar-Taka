@@ -1,75 +1,120 @@
-<?xml version="1.0" encoding="utf-8"?>
-<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_marginBottom="@dimen/spacing_sm"
+    android:layout_marginStart="8dp"
+    android:layout_marginEnd="8dp"
+    android:layout_marginBottom="8dp"
     android:clickable="true"
-    android:focusable="true">
+    android:focusable="true"
+    app:cardCornerRadius="28dp"
+    app:cardElevation="4dp"
+    app:strokeWidth="0dp">
 
-    <LinearLayout
+    <FrameLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:gravity="center_vertical"
-        android:orientation="horizontal"
-        android:paddingStart="14dp"
-        android:paddingTop="14dp"
-        android:paddingEnd="4dp"
-        android:paddingBottom="14dp">
+        android:layout_height="wrap_content">
 
         <ImageView
-            android:layout_width="46dp"
-            android:layout_height="46dp"
-            android:background="@drawable/bg_icon_circle"
+            android:layout_width="170dp"
+            android:layout_height="56dp"
+            android:layout_gravity="bottom|end"
             android:importantForAccessibility="no"
-            android:padding="11dp"
-            android:src="@drawable/ic_person"
-            app:tint="?attr/colorPrimary" />
+            android:scaleType="fitXY"
+            android:src="@drawable/bg_person_card_wave" />
 
         <LinearLayout
-            android:layout_width="0dp"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginStart="12dp"
-            android:layout_weight="1"
-            android:orientation="vertical">
+            android:gravity="center_vertical"
+            android:minHeight="104dp"
+            android:layout_margin="4dp"
+            android:orientation="horizontal">
 
-            <TextView
-                android:id="@+id/personName"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:fontFamily="@font/poppins_semibold"
-                android:textAppearance="?attr/textAppearanceTitleMedium"
-                android:textSize="16sp"
-                tools:text="Rahim Ahmed" />
+            <!-- avatar + status badge -->
+            <FrameLayout
+                android:layout_width="72dp"
+                android:layout_height="72dp">
 
-            <TextView
-                android:id="@+id/personPhone"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:fontFamily="@font/poppins_semibold"
-                android:textAppearance="?attr/textAppearanceBodySmall"
-                tools:text="+880 1XX-XXXXXXX" />
+                <ImageView
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:background="@drawable/bg_icon_circle"
+                    android:importantForAccessibility="no"
+                    android:padding="19dp"
+                    android:src="@drawable/ic_person"
+                    app:tint="@color/color_primary" />
 
-            <TextView
-                android:id="@+id/personStatus"
-                android:layout_width="wrap_content"
+                <ImageView
+                    android:id="@+id/personStatusBadge"
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:layout_gravity="bottom|end"
+                    android:background="@drawable/bg_person_badge_ring"
+                    android:importantForAccessibility="no"
+                    android:padding="2dp"
+                    android:src="@drawable/ic_check_circle_filled" />
+
+            </FrameLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="4dp"
-                android:fontFamily="@font/poppins_semibold"
-                android:textAppearance="?attr/textAppearanceBodyMedium"
-                android:textStyle="bold"
-                tools:text="You'll receive ৳6,000.00" />
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/personName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:maxLines="1"
+                    android:textAppearance="?attr/textAppearanceTitleMedium"
+                    android:textSize="19sp"
+                    tools:text="Sourov" />
+
+                <TextView
+                    android:id="@+id/personPhone"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:textAppearance="?attr/textAppearanceBodySmall"
+                    android:textSize="15sp"
+                    tools:text="01568190158" />
+
+                <TextView
+                    android:id="@+id/personStatus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:background="@drawable/bg_balance_pill"
+                    android:drawablePadding="8dp"
+                    android:drawableStart="@drawable/ic_check_circle_filled"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:gravity="center_vertical"
+                    android:paddingStart="10dp"
+                    android:paddingTop="6dp"
+                    android:paddingEnd="14dp"
+                    android:paddingBottom="6dp"
+                    android:textAppearance="?attr/textAppearanceBodyMedium"
+                    android:textStyle="bold"
+                    tools:text="You'll receive ৳5.00" />
+
+            </LinearLayout>
+
+            <ImageButton
+                android:id="@+id/personMenuButton"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/action_more_options"
+                app:srcCompat="@drawable/ic_more_vert"
+                app:tint="@color/chart_1" />
+
         </LinearLayout>
-
-        <ImageButton
-            android:id="@+id/personMenuButton"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:background="?attr/selectableItemBackgroundBorderless"
-            android:contentDescription="@string/action_more_options"
-            app:srcCompat="@drawable/ic_more_vert"
-            app:tint="?attr/colorOnSurfaceVariant" />
-
-    </LinearLayout>
+    </FrameLayout>
 </com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="120dp" android:height="90dp" android:viewportWidth="120" android:viewportHeight="90">
+    <!--  left person  -->
+    <path android:fillAlpha="0.28" android:fillColor="@color/color_on_hero" android:pathData="M22,30m-11,0a11,11 0,1 1,22 0a11,11 0,1 1,-22 0"/>
+    <path android:fillAlpha="0.28" android:fillColor="@color/color_on_hero" android:pathData="M4,90 C4,62 12,48 22,48 C32,48 40,62 40,90 Z"/>
+    <!--  right person  -->
+    <path android:fillAlpha="0.28" android:fillColor="@color/color_on_hero" android:pathData="M98,30m-11,0a11,11 0,1 1,22 0a11,11 0,1 1,-22 0"/>
+    <path android:fillAlpha="0.28" android:fillColor="@color/color_on_hero" android:pathData="M80,90 C80,62 88,48 98,48 C108,48 116,62 116,90 Z"/>
+    <!--  center person (front)  -->
+    <path android:fillAlpha="0.4" android:fillColor="@color/color_on_hero" android:pathData="M60,22m-14,0a14,14 0,1 1,28 0a14,14 0,1 1,-28 0"/>
+    <path android:fillAlpha="0.4" android:fillColor="@color/color_on_hero" android:pathData="M34,90 C34,56 46,42 60,42 C74,42 86,56 86,90 Z"/>
+</vector>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Widget.Hisab.Reports.Card" parent="Widget.Hisab.Card">
+        <item name="cardCornerRadius">28dp</item>
+        <item name="cardElevation">4dp</item>
+    </style>
+
+    <style name="Hisab.Reports.CardTitle" parent="TextAppearance.Hisab.TitleMedium">
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="Hisab.Reports.StatLabel" parent="TextAppearance.Hisab.LabelMedium">
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="Hisab.Reports.StatValue" parent="TextAppearance.Hisab.TitleLarge">
+        <item name="android:fontFamily">@font/poppins_bold</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+
+    <style name="Hisab.Reports.StatNote" parent="TextAppearance.Hisab.BodySmall">
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <style name="Hisab.Reports.HeaderButton" parent="Widget.Hisab.Button.Text">
+        <item name="backgroundTint">@color/color_secondary</item>
+        <item name="android:textColor">@color/chart_1</item>
+        <item name="iconTint">@color/chart_1</item>
+        <item name="iconSize">18dp</item>
+        <item name="iconPadding">6dp</item>
+        <item name="cornerRadius">20dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">14dp</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+    </style>
+
+</resources>
